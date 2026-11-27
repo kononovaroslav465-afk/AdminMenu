@@ -1,0 +1,23 @@
+name: AdminMenu
+version: 1.0
+main: ru.adminmenu.Main
+api-version: '1.16'
+softdepend: [LuckPerms]
+commands:
+  adminmenu: {description: Открыть меню, aliases: [am]}
+  ban: {description: "/ban ник время причина"}
+  unban: {description: "/unban ник"}
+  mute: {description: "/mute ник время причина"}
+  check: {description: "/check ник"}
+  god: {description: "/god [ник]"}
+  fly: {description: "/fly [ник]"}
+  tp: {description: "/tp ник [ник2]"}
+  vanish: {description: "/vanish [ник]"}
+  prefix: {description: "/prefix ник префикс"}
+  day: {description: "/day"}
+  night: {description: "/night"}
+  kick: {description: "/kick ник причина"}
+  gm: {description: "/gm 0-3 [ник]"}
+permissions:
+  adminmenu.admin:
+    default: op
